@@ -16,7 +16,7 @@ Functions:
 -OS:
 
 * `os.start.file` Opens a file
-* `ps.close.directory` Closes a folder
+* `os.close.directory` Closes a folder
 * `os.close.file` Closes a File's entire Process by Name
 -Variables:
 * `variable.set` Sets a Variable
