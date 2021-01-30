@@ -1,4 +1,4 @@
-**Welcome to the VPL Documentation!**
+### **Welcome to the VPL Documentation!**
 
 ***
 
@@ -6,7 +6,7 @@ ArgTypes:
 * `("{}")` String
 * `(>>{})` Function
 
-Functions:
+**Functions:**
 
 -Console:
 
@@ -25,3 +25,14 @@ Functions:
 -Other:
 
 * `goto` Go to a location line
+
+**Controllers:**
+* `/cond.` Runs functions if applied rules are followed, otherwise skips the function
+* `|chck|` Implies if reading condition or function
+
+**Statements:**
+* `(Check:True)` Checks if the statement in its instance is true
+* `(Check:False)` Checks if the statement in its instance is false
+* `<==>` Checks for equality between two values
+* `<!=>` Checks for at least one difference between two values
+* `<within>` Checks if the first value is within the second
