@@ -38,3 +38,6 @@ ArgTypes:
 * `<==>` Checks for equality between two values
 * `<!=>` Checks for at least one difference between two values
 * `<within>` Checks if the first value is within the second
+
+**Default Arguments**
+* `value.default` Returns the value used last
