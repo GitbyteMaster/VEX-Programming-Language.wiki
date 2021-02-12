@@ -18,6 +18,7 @@ ArgTypes:
 * `os.start.file` Opens a file
 * `os.close.directory` Closes a folder
 * `os.close.file` Closes a File's entire Process by Name
+* `os.start.warp` Closes VEX to open another file
 
 -Variables:
 
