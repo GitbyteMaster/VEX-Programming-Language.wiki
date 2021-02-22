@@ -7,6 +7,9 @@ ArgTypes:
 * `(>>{})` Function
 
 **Functions:**
+-Utility Modules
+
+* `efrm ["util", ("{}")]: import [util.web]` Imports HTML Code writing
 
 -Console:
 
